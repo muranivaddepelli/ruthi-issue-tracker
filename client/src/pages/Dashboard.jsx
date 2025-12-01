@@ -68,7 +68,7 @@ export default function Dashboard({ user }) {
         >
           <option value="">All Status</option>
           <option>Open</option>
-          <option>In Progress</option>
+          <option>In-Progress</option>
           <option>Resolved</option>
         </select>
 
@@ -137,7 +137,7 @@ export default function Dashboard({ user }) {
                 className={`px-3 py-1 rounded-full text-sm ${
                   issue.status === "Resolved"
                     ? "bg-green-100 text-green-700"
-                    : issue.status === "In Progress"
+                    : issue.status === "In-Progress"
                     ? "bg-yellow-100 text-yellow-700"
                     : "bg-red-100 text-red-700"
                 }`}
